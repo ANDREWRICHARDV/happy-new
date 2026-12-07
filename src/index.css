@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: clip;
+    overflow-y: auto;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background-color: #fff8f5;
+    color: #1e1b19;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Archival print framing for luxury photography */
+.archival-frame {
+  padding: 0.5rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 53, 39, 0.14);
+  box-shadow: 0 18px 45px -24px rgba(0, 32, 22, 0.28);
+}
+
+.archival-frame-dark {
+  padding: 0.5rem;
+  background-color: #001a12;
+  border: 1px solid rgba(254, 212, 136, 0.24);
+  box-shadow: 0 22px 50px -24px rgba(0, 0, 0, 0.55);
+}
+
+.font-serif-luxury {
+  font-family: 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Spatial 3D & Glassmorphism */
+.spatial-stage {
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+
+.glass-dark-sheen {
+  background: linear-gradient(135deg, rgba(0, 53, 39, 0.9) 0%, rgba(2, 36, 26, 0.85) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(254, 212, 136, 0.28);
+  box-shadow: 0 24px 50px -15px rgba(0, 20, 14, 0.45);
+}
+
+/* Pulsing spatial hotspots */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.animate-radar {
+  animation: radar-pulse 2.6s cubic-bezier(0.2, 0, 0.3, 1) infinite;
+}
+
+/* Animated circuit signal flow */
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.animate-circuit-flow {
+  stroke-dasharray: 8 16;
+  animation: flow-dash 1.8s linear infinite;
+}
+
+/* Subtle DNA rotation ring */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+/* Custom drawer slide transitions */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
